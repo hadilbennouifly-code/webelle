@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webelle</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="top">
+
+  <nav class="nav">
+    <a class="logo" href="#top">Web<em>elle</em></a>
+    <a class="link" href="#top" data-i18n="nav_home">Accueil</a>
+    <a class="link" href="#services" data-i18n="nav_services">Services</a>
+    <a class="link" href="#tarifs" data-i18n="nav_prices">Tarifs</a>
+    <a class="link" href="#portfolio" data-i18n="nav_portfolio">Portfolio</a>
+    <a class="link" href="#contact" data-i18n="nav_contact">Contact</a>
+    <a class="pill" href="#contact" data-i18n="cta_contact">Me contacter</a>
+    <button id="theme" class="pill outline" type="button" data-i18n="theme">Mode sombre</button>
+    <button class="pill outline lang" data-lang="fr" type="button">FR</button>
+    <button class="pill outline lang" data-lang="en" type="button">EN</button>
+    <button class="pill outline lang" data-lang="ar" type="button">AR</button>
+  </nav>
+
+  <header class="hero">
+    <div class="glow"></div>
+    <span class="chip" data-i18n="chip">Belle sur le web, fiable pour vos clients</span>
+    <h1>Web<em>elle</em></h1>
+    <p class="lead" data-i18n="lead">Des sites web qui vous ressemblent. Élégants, adaptés au téléphone, pour les commerces et les indépendants.</p>
+    <div class="btns">
+      <a class="pill" href="#contact" data-i18n="cta_contact">Me contacter</a>
+      <a class="pill outline" href="#tarifs" data-i18n="cta_prices">Voir les tarifs</a>
+    </div>
+    <div class="badge">
+      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true">
+        <defs><path id="cp" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/></defs>
+        <text font-size="9.2" fill="currentColor"><textPath href="#cp" textLength="228" lengthAdjust="spacing">WEBELLE · SITES WEB · SEO · DESIGN ·</textPath></text>
+      </svg>
+      <svg class="star" width="28" height="28" viewBox="0 0 24 24" fill="#4B0082" aria-hidden="true"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"/></svg>
+    </div>
+  </header>
+
+</div>
+<div class="marquee">
+  <div class="track">
+    <div class="group">
+      <span>Création de sites</span><span>SEO</span><span>Design</span><span>Webelle</span>
+      <span>Création de sites</span><span>SEO</span><span>Design</span><span>Webelle</span>
+      <span>Création de sites</span><span>SEO</span><span>Design</span><span>Webelle</span>
+    </div>
+    <div class="group" aria-hidden="true">
+      <span>Création de sites</span><span>SEO</span><span>Design</span><span>Webelle</span>
+      <span>Création de sites</span><span>SEO</span><span>Design</span><span>Webelle</span>
+      <span>Création de sites</span><span>SEO</span><span>Design</span><span>Webelle</span>
+    </div>
+  </div>
+</div>
+<main class="wrap">
+
+  <section id="services">
+    <h2 data-i18n="services_title">Mes <em>services</em></h2>
+    <div class="list">
+      <div class="row on">
+        <div class="text">
+          <h3 data-i18n="service_1_title">Création de sites web sur mesure</h3>
+          <p data-i18n="service_1_desc">Un site unique, pensé pour votre image.</p>
+        </div>
+        <div class="tab step">01</div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3 data-i18n="service_2_title">Optimisation SEO</h3>
+          <p data-i18n="service_2_desc">Des mots-clés et un contenu qui vous font remonter sur Google.</p>
+        </div>
+        <div class="tab">02</div>
+      </div>
+    </div>
+  </section>
+    <section id="tarifs">
+    <h2 data-i18n="prices_title"><em>Tarifs</em> clairs</h2>
+    <div class="list">
+      <div class="row">
+        <div class="text">
+          <h3 data-i18n="price_1_title">Page unique</h3>
+          <p data-i18n="price_1_desc">Une page de présentation avec formulaire. 1 semaine.</p>
+        </div>
+        <div class="tab price">30 000 DA</div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3 data-i18n="price_2_title" >Site vitrine</h3>
+          <p data-i18n="price_2_desc">3 à 5 pages, adapté au téléphone, formulaire de contact. 2 à 3 semaines.</p>
+        </div>
+        <div class="tab price">45 000 DA</div>
+      </div>
+      <div class="row">
+        <div class="text">
+          <h3 data-i18n="price_3_title">SEO de base</h3>
+          <p data-i18n="price_3_desc">Optimisation d’un site existant. 1 semaine.</p>
+        </div>
+        <div class="tab price">15 000 DA</div>
+      </div>
+      <div class="row on">
+        <div class="text">
+          <h3><span data-i18n="price_4_title">Pack Vitrine plus SEO</span><span class="tag" data-i18n="tag">Populaire</span></h3>
+          <p data-i18n="price_4_desc">Site vitrine de 3 à 5 pages avec SEO de base. 3 semaines.</p>
+        </div>
+        <div class="tab price">55 000 DA</div>
+      </div>
+    </div>
+  </section>
+    <section id="portfolio">
+    <h2 data-i18n="portfolio_title">Mon <em>portfolio</em></h2>
+    <div class="tiles">
+      <div class="tile photo"><img src="laptop.avif" alt="Ordinateur portable sur un bureau"></div>
+      <div class="tile"><em data-i18n="soon">Projet à venir</em></div>
+      <div class="tile"><em data-i18n="soon">Projet à venir</em></div>
+    </div>
+  </section>
+    <section id="contact">
+    <div class="card">
+      <div>
+        <h2 data-i18n="contact_title">Parlons de <em>votre projet.</em></h2>
+        <p data-i18n="contact_desc">Dites-moi ce dont vous avez besoin, je vous réponds avec un devis.</p>
+        <a class="ig" href="https://www.instagram.com/webelle_studio/" data-i18n="contact_instagram">Suivez-nous sur Instagram</a>
+      </div>
+      <form>
+        <label for="name" data-i18n="form_name">Votre nom</label>
+        <input type="text" id="name">
+        <label for="email" data-i18n="form_email">Votre e-mail</label>
+        <input type="email" id="email">
+        <label for="service" data-i18n="form_service">Service souhaité</label>
+        <select id="service">
+          <option value="Création de sites web sur mesure" data-i18n="service_1_title">Création de sites web sur mesure</option>
+          <option value="Optimisation SEO" data-i18n="service_2_title">Optimisation SEO</option>
+        </select>
+        <label for="message" data-i18n="form_message">Votre message</label>
+        <textarea id="message"></textarea>
+        <div class="check">
+          <input type="checkbox" id="quote">
+          <label for="quote" data-i18n="form_quote">Je souhaite un devis</label>
+        </div>
+        <button class="pill" type="submit" data-i18n="form_submit">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="flogo">Web<em>elle</em></div>
+  <p class="copy" data-i18n="footer">© 2026 Webelle, tous droits réservés</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
