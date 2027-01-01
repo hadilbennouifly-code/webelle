@@ -126,24 +126,24 @@
         <p data-i18n="contact_desc">Dites-moi ce dont vous avez besoin, je vous réponds avec un devis.</p>
         <a class="ig" href="https://www.instagram.com/webelle_studio/" data-i18n="contact_instagram">Suivez-nous sur Instagram</a>
       </div>
-      <form>
-        <label for="name" data-i18n="form_name">Votre nom</label>
-        <input type="text" id="name">
-        <label for="email" data-i18n="form_email">Votre e-mail</label>
-        <input type="email" id="email">
-        <label for="service" data-i18n="form_service">Service souhaité</label>
-        <select id="service">
-          <option value="Création de sites web sur mesure" data-i18n="service_1_title">Création de sites web sur mesure</option>
-          <option value="Optimisation SEO" data-i18n="service_2_title">Optimisation SEO</option>
-        </select>
-        <label for="message" data-i18n="form_message">Votre message</label>
-        <textarea id="message"></textarea>
-        <div class="check">
-          <input type="checkbox" id="quote">
-          <label for="quote" data-i18n="form_quote">Je souhaite un devis</label>
-        </div>
-        <button class="pill" type="submit" data-i18n="form_submit">Envoyer</button>
-      </form>
+      <form action="https://formspree.io/f/xdezjqbz" method="POST">
+  <label for="name" data-i18n="form_name">Votre nom</label>
+  <input type="text" id="name" name="name" required>
+  <label for="email" data-i18n="form_email">Votre e-mail</label>
+  <input type="email" id="email" name="email" required>
+  <label for="service" data-i18n="form_service">Service souhaité</label>
+  <select id="service" name="service">
+    <option value="Création de sites web sur mesure" data-i18n="service_1_title">Création de sites web sur mesure</option>
+    <option value="Optimisation SEO" data-i18n="service_2_title">Optimisation SEO</option>
+  </select>
+  <label for="message" data-i18n="form_message">Votre message</label>
+  <textarea id="message" name="message" required></textarea>
+  <div class="check">
+    <input type="checkbox" id="quote" name="devis" value="Oui">
+    <label for="quote" data-i18n="form_quote">Je souhaite un devis</label>
+  </div>
+  <button class="pill" type="submit" data-i18n="form_submit">Envoyer</button>
+</form>
     </div>
   </section>
 
