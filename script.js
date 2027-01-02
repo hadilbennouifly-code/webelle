@@ -8,6 +8,7 @@ function mettreAJourBoutonTheme() {
 
 bouton.addEventListener("click", function () {
   document.body.classList.toggle("sombre");
+  localStorage.setItem("theme", document.body.classList.contains("sombre") ? "sombre" : "clair");
   mettreAJourBoutonTheme();
 });
 
@@ -162,4 +163,21 @@ document.querySelectorAll(".lang").forEach(function (b) {
   });
 });
 
+if (localStorage.getItem("theme") === "sombre") {
+  document.body.classList.add("sombre");
+}
+
 appliquer(langue);
+
+document.querySelectorAll(".list .row").forEach((row) => {
+  row.addEventListener("click", () => {
+    const list = row.closest(".list");
+    const wasOn = row.classList.contains("on");
+
+    list.querySelectorAll(".row.on").forEach((r) => r.classList.remove("on"));
+
+    if (!wasOn) {
+      row.classList.add("on");
+    }
+  });
+});
