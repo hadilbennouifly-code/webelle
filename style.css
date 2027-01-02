@@ -72,7 +72,7 @@ a { color: inherit; }
   animation: drift 8s ease-in-out infinite alternate;
 }
 @keyframes drift {
-  to { transform: translateX(220px) scale(1.1); }
+  to { transform: translateX(60px) scale(1.05); }
 }
 .chip {
   position: relative;
@@ -130,16 +130,21 @@ h1 em { color: #4B0082; letter-spacing: -0.04em; }
   display: flex;
   width: max-content;
   animation: scroll 22s linear infinite;
+  will-change: transform;
 }
-.group { display: flex; }
+.group {
+  display: flex;
+  flex-shrink: 0;
+}
 .group span {
   font-size: 22px;
   font-weight: 300;
-  padding-right: 48px;
+  padding-inline-end: 48px;
   white-space: nowrap;
 }
 @keyframes scroll {
-  to { transform: translateX(60px) scale(1.05); }
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
 }
 section { padding: 96px 0 0; }
 h2 {
@@ -183,7 +188,11 @@ h2 em { color: #4B0082; }
   font-weight: 300;
   transition: background 0.3s ease, color 0.3s ease;
 }
-.row:hover .tab, .row.on .tab {
+.row:hover .tab {
+  background: #4B0082;
+  color: #fff;
+}
+.row.on .tab {
   background: #4B0082;
   color: #fff;
 }
